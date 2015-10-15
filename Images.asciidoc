@@ -150,3 +150,6 @@ MyStyle {
     cn1-9patch: 5px 8px 4px 10px;
 }
 ----
+
+TIP: The order (top, right, bottom, left) is the same as the standard order for CSS padding, borders, and margins.
+
