@@ -195,6 +195,7 @@ MyContainer {
     background-image: url(myimage.png);
     cn1-background-type: cn1-image-scaled-fill;
 }
+----
 
 == Image Compression
 
