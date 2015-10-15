@@ -9,11 +9,30 @@ Since Codename One stylesheets are meant to be used with Codename One component 
 +
 If no class is specified, then the selector targets "all" states of the given component.
 
-**Examples:**
+The following are a few possible selectors you can include in your stylesheet.
 
-. `Button { .... }` - Defines styles for the "Button" UIID.
-. `Button.pressed { ... }` - Defines styles for the "Button" UIID's "pressed" state.
-. `Button, TextField, Form { ... }` - Defines styles for the "Button", "TextField", and "Form" UIIDs.
+. `Button` - Defines styles for the "Button" UIID.
+. `Button.pressed` - Defines styles for the "Button" UIID's "pressed" state.
+. `Button, TextField, Form ` - Defines styles for the "Button", "TextField", and "Form" UIIDs.
+
+**Example 1:**
+
+The following example creates a simple button with a border, and text aligned center.  By default the button will have a transparent background, but when it is pressed, it will have a gray background:
+
+[source,css]
+----
+Button {
+    text-align: center;
+    border: 1px solid gray;
+    background-color: transparent;
+}
+
+Button.pressed {
+    background-color: gray;
+}
+----
+
+
 
 
  
