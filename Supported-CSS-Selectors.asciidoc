@@ -44,7 +44,26 @@ MyButton {
 }
 ----
 
+== Special Selectors
 
+=== `#Device`
 
+The `#Device` selector allows you to define which device resolutions this CSS file should target.  Mutli-images generated from this style-sheet will only be include variants for device resolutions in the range `(min-resolution, max-resolution)` as defined in this section.  By default all resolutions are generated.
 
+[source,css]
+----
+#Device {
+    min-resolution: 120dpi;
+    max-resolution: 480dpi;
+    resolution: 480dpi;
+}
+----
+
+=== `#Constants`
+
+The `#Constants` selector allows you to specify theme constants.
+
+=== `Default`
+
+The `Default` selector is special in that it will set properties on the theme's "default" element.  The default element is a special UIID in Codename One from which all other UIIDs in the same theme are derived.  This is a good place to set things like default fonts or background-colors.
  
