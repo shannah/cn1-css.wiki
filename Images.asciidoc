@@ -1,0 +1,53 @@
+Images are supported as both "inputs" of the stylesheet, and as outputs to the compiled resource file.   "Input" images are usually specified via the `background-image` property in a selector. "Output" images are always saved as multi-images inside the resource file.  
+
+== Image DPI and Device Densities
+
+In order to appropriately size the image, the CSS compiler needs to know what the source density of the image is.  E.g. if an image is 160x160 pixels with a source density of 160dpi (i.e. medium density - or the same as an iPhone 3G), then the resulting multi-image will be sized at 160x160 for medium density devices and 320x320 on very high density devices (e.g. iPhone 4S Retina) - which will result in the same perceived size to the user of 1x1 inch.
+
+However if the image has a source density of 320dpi, then the resulting multi-image would be 80x80 pixels on medium density devices and 160x160 pixels on very high density devices.
+
+Some images have this density information embedded in the image itself so that the CSS processor will know how to resize the image properly.  However, it is usually better to explicitly document your intentions by including the `cn1-source-dpi` property as follows:
+
+[source,css]
+----
+SomeStyle {
+    background-image: url(images/my-image.png);
+    cn1-source-dpi: 160;
+}
+----
+
+== Multi-Images as Inputs
+
+If you have already generated images in all of the appropriate sizes for all densities, you can provide them in the same file structure used by the Codename One XML resource files:  The image path is a directory that contains images named after the density that they are intended to be used for.  The possible names include:
+
+. verylow.png
+. low.png
+. medium.png
+. high.png
+. veryhigh.png
+. 560.png
+. hd.png
+. 2hd.png
+. 4k.png
+
+E.g. Given the CSS directives:
+
+[source,css]
+----
+MyStyle {
+    background-image: url(images/mymultiimage.png);
+}
+----
+
+The files would look like:
+
+----
+css/
+ +--- mycssfile.css
+ +--- images/
+       +--- mymultiimage.png/
+             +--- verylow.png
+             +--- low.png
+             +--- medium.png
+              ... etc...
+----
