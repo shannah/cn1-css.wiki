@@ -18,6 +18,8 @@ SomeStyle {
 
 == Multi-Images as Inputs
 
+WARNING: Using Multi-images as inputs as described in this section is not part of the 1.0 release.  It will be included in 1.1.
+
 If you have already generated images in all of the appropriate sizes for all densities, you can provide them in the same file structure used by the Codename One XML resource files:  The image path is a directory that contains images named after the density that they are intended to be used for.  The possible names include:
 
 . verylow.png
@@ -51,3 +53,30 @@ css/
              +--- medium.png
               ... etc...
 ----
+
+NOTE: Multi-image inputs are only supported for local URLs.  You cannot use remove (e.g. `http://`) urls with multi-image inputs.
+
+== Image Constants
+
+Theme constants can be images.  The convention is to suffix the constant name with "Image" so that it will be treated as an image.  In addition to the standard `url()` notation for specifying a constant image, you can provide a simple string name of the image, and the CSS processor will try to find an image by that name specified as a background image for one of the styles.  If it cannot find one, it will look inside a special directory named "res" (located in the same directory as the CSS stylesheet), inside which it will look for a directory named the same as the stylesheet, inside which it will look for a directory with the specified multi-image.  This directory structure is the same as used for Codename One's XML resources directory.
+
+E.g.  In the CSS file "mycssfile.css":
+
+[source,css]
+----
+radioSelectedFocusImage: "Radio_btn_Press.png";
+----
+
+Will look for a directory located at `res/mycssfile.css/Radio_btn_Press.png/` with the following images:
+
+. verylow.png
+. low.png
+. medium.png
+. high.png
+. veryhigh.png
+. 560.png
+. hd.png
+. 2hd.png
+. 4k.png
+
+It will then create a multi-image from these images and include them in the resource file.
