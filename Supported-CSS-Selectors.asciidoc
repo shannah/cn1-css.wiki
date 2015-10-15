@@ -23,7 +23,7 @@ The following example creates a simple button with a border, and text aligned ce
 ----
 Button {
     text-align: center;
-    border: 1px solid gray;
+    border: 1pt solid gray;
     background-color: transparent;
 }
 
