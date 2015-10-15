@@ -80,3 +80,49 @@ Will look for a directory located at `res/mycssfile.css/Radio_btn_Press.png/` wi
 . 4k.png
 
 It will then create a multi-image from these images and include them in the resource file.
+
+== Image Recipes
+
+=== Import Multiple Images In Single Selector
+
+It is quite useful to be able to embed images inside the resource file that is generated from the CSS stylesheet so that you can access the images using the `Resources.getImage()` method in your app and set it as an icon on a button or label.  In this case, it is easier to simply create a dummy style that you don't intend to use and include multiple images in the background-image property like so:
+
+[source,css]
+----
+Images {
+    background-image: url(images/NowLogo.png),
+        url(images/Username-icon.png),
+        url(images/Password-icon.png),
+        url(images/Name-icon.png), 
+        url(images/Email-icon.png), 
+        url(images/SeaIce.png), 
+        url(images/Back-icon.png), 
+        url(images/Source-icon.png), 
+        url(images/Date-icon.png), 
+        url(images/Arrow-right.png), 
+        url(images/Share-icon.png),
+        url(images/Text-icon.png),
+        url(images/Comments-icon.png),
+        url(images/RedPlanet.png),
+        url(images/News-icon.png),
+        url(images/Channels-icon.png),
+        url(images/Bookmarks-icon.png),
+        url(images/Overview-icon.png),
+        url(images/Calendar-icon.png),
+        url(images/Timeline-icon.png),
+        url(images/Profile-icon.png),
+        url(images/Widgets-icon.png),
+        url(images/Settings-icon.png),
+        url(images/Bookmark-icon.png);
+}
+----
+
+Then in Java, I might do something like:
+
+[source,java]
+----
+Resources theme = Resources.openLayered("/theme.css.res");
+
+Label bookmark = new Label(theme.getImage("Bookmark-icon.png"));
+----
+
