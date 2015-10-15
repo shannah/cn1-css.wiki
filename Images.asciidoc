@@ -153,3 +153,46 @@ MyStyle {
 
 TIP: The order (top, right, bottom, left) is the same as the standard order for CSS padding, borders, and margins.
 
+=== Image Backgrounds
+
+Component backgrounds in Codename One are a common source of confusion for newcomers because there are 3 different properties that can be used to define what a component's background looks like, and they have priorities:
+
+. Background Color - You can specify an RGB color to be used as the background for a component.  
+. Background Image - You can specify an image to be used as the background for a component.  Codename One includes settings to define how the image is treated, e.g. scale/fill, tile, etc. If a background image is specified, it will override the background color setting - unless the image has transparent regions.
+. Image Border - You can define a 9-piece image border which will effectively cover the entire background of the component.  If an image border is specified, it will override the background image of the component.
+
+A common scenario that I run into is trying to set the background color of a component and see no change when I preview my form because the style had an image background defined - which overrides my background color change.
+
+The potential for confusion is mitigated somewhat, but still exists when using CSS.  You can make your intentions explicit by adding the `cn1-background-type` property to your style.  Possible values include:
+
+. `cn1-image-scaled`
+. `cn1-image-scaled-fill`
+. `cn1-image-scaled-fit`
+. `cn1-image-tile-both`
+. `cn1-image-tile-valign-left`
+. `cn1-image-tile-valign-center`
+. `cn1-image-tile-valign-right`
+. `cn1-image-tile-halign-top`
+. `cn1-image-tile-halign-center`
+. `cn1-image-tile-halign-bottom`
+. `cn1-image-align-bottom`
+. `cn1-image-align-left`
+. `cn1-image-align-right`
+. `cn1-image-align-center`
+. `cn1-image-align-top-left`
+. `cn1-image-align-top-right`
+. `cn1-image-align-bottom-left`
+. `cn1-image-align-bottom-right`
+. `cn1-image-border`
+. `cn1-none`
+. `none`
+
+==== Example Setting Background Image to Scale Fill
+
+[source,css]
+----
+MyContainer {
+    background-image: url(myimage.png);
+    cn1-background-type: cn1-image-scaled-fill;
+}
+
