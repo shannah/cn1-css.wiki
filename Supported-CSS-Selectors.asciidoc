@@ -32,6 +32,18 @@ Button.pressed {
 }
 ----
 
+**Example 2: Inheriting properties using `cn1-derive`**
+
+The following example defines a custom Button style named "MyButton" that inherits all of the styles of Button but changes the background color to blue.
+
+[source,css]
+----
+MyButton {
+   cn1-derive: Button;
+   background-color: blue;
+}
+----
+
 
 
 
