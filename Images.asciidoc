@@ -126,3 +126,27 @@ Resources theme = Resources.openLayered("/theme.css.res");
 Label bookmark = new Label(theme.getImage("Bookmark-icon.png"));
 ----
 
+=== Loading Images from URLs
+
+You can also load images from remote URLs.  E.g.
+
+[source,css]
+----
+Images {
+    background-image: url(http://solutions.weblite.ca/logo.png);
+}
+----
+
+=== Generating 9-Piece Image Borders
+
+If you intend to use an input image as the basis of a 9-piece image border, you'll need to specify the "slice" points - where the image should be sliced to produce the 9 images.  These are specified with the `cn1-9patch` directive, which takes 4 pixel values to indicate the top, right, bottom, and left slice offsets.
+
+E.g. Suppose you want the image to be sliced in such a way that the left slices are 10 pixels wide, the top slices are 5 pixels high, the right slices are 8 pixels wide, and the bottom slices are 4 pixels high, you would have:
+
+[source,css]
+----
+MyStyle {
+    background-image: url(myimage.png);
+    cn1-9patch: 5px 8px 4px 10px;
+}
+----
