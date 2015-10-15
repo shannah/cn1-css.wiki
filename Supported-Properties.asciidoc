@@ -1,0 +1,28 @@
+== Standard CSS Properties
+
+. `padding`  (and variants)
+. `margin` (and variants)
+. `border` (and variants)
+. `border-radius`
+. `background`
+. `background-color`
+. `background-repeat`
+. `background-image`
+. `font`
+. `font-family`
+. `font-style`
+. `font-size`
+. `@font-face`
+. `color`
+. `text-align`
+. `opacity`
+. `box-shadow`
+. `width`  (only used for generating background-images and borders)
+. `height` (only used for generating background-images and borders)
+
+== Custom Properties
+
+. `cn1-source-dpi` - Used to specify source DPI for multi-image generation of background images.
+. `cn1-background-type` - Used to explicitly specify the background-type that should be used for the class.
+. `cn1-9patch` - Used to explicitly specify the slices used when generating 9-piece borders.
+. `cn1-derive` - Used to specify that this UIID should derive from an existing UIID.
