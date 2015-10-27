@@ -1,3 +1,5 @@
+== Netbeans Instructions
+
 . Download latest https://github.com/shannah/cn1-css/releases[cn1css-ant-task.jar] and copy into your project's `lib` directory.
 . Copy the following snippet into you project's `build.xml` file:
 +
@@ -25,3 +27,31 @@ to
  <target name="-pre-compile" depends="compile-css">
 ----
  
+== Eclipse Instructions
+
+. Download latest https://github.com/shannah/cn1-css/releases[cn1css-ant-task.jar] and copy into your project's `lib` directory.
+. Copy the following snippet into you project's `build.xml` file:
++
+[source,xml]
+----
+    <taskdef name="compileCSS"
+        classname="com.codename1.ui.css.CN1CSSCompileTask"
+        classpath="lib/cn1css-ant-task.jar"/>
+    
+    <target name="compile-css">
+        <compileCSS/>
+    </target>
+----
+. Change the following line in your project's `build.xml` file:
++
+[source,xml]
+----
+ <target name="jar">
+----
++
+to
++
+[source,xml] 
+----
+ <target name="jar" depends="compile-css">
+----
