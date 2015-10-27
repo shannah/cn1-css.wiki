@@ -26,6 +26,8 @@ to
 ----
  <target name="-pre-compile" depends="compile-css">
 ----
+
+Now that you have the build script set up to process CSS files, you can add a CSS file to your project and use it in your project.  Check out https://github.com/shannah/cn1-css#usage--how-it-works[usage instructions] for more.
  
 == Eclipse Instructions
 
@@ -55,3 +57,5 @@ to
 ----
  <target name="jar" depends="compile-css">
 ----
+
+Now that you have the build script set up to process CSS files, you can add a CSS file to your project and use it in your project.  Check out https://github.com/shannah/cn1-css#usage--how-it-works[usage instructions] for more.
