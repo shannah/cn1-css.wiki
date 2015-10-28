@@ -57,5 +57,11 @@ to
 ----
  <target name="jar" depends="compile-css">
 ----
+. Eclipse doesn't automatically recognize changes made to files from outside eclipse (like by ANT), so we need to tell it to explicitly synchronize the .res files that will be generated.  To that end:
+  . Select the `Run` > `External Tools` > `External Tools Configuration` menu item.
+  . Select the "Refresh" tab.
+  . Check the "Refresh resources upon completion" box.
+  . Select "Specific Resources", then click the "Specify Resources..." button.
+  . Select the "src" directory in the file dialog.
 
 Now that you have the build script set up to process CSS files, you can add a CSS file to your project and use it in your project.  Check out https://github.com/shannah/cn1-css#usage--how-it-works[usage instructions] for more.
