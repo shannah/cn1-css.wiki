@@ -37,6 +37,7 @@ This section will contain more in-depth coverage of supported CSS properties and
 
 **Available Properties**
 
+[cols="2*"]
 |===
 |underline
 |Underlines text.  E.g. `text-decoration: underline;`
