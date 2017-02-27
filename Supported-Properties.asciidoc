@@ -38,24 +38,24 @@ This section will contain more in-depth coverage of supported CSS properties and
 **Available Properties**
 
 |===
-| underline
-| Underlines text.  E.g. `text-decoration: underline;`
+|underline
+|Underlines text.  E.g. `text-decoration: underline;`
 
-| overline
-| Overlines text.  E.g. `text-decoration: overline;`
+|overline
+|Overlines text.  E.g. `text-decoration: overline;`
 
-| line-through
-| Strikes through text. E.g. `text-decoration: line-through;`
+|line-through
+|Strikes through text. E.g. `text-decoration: line-through;`
 
-| none
-| No text decoration.  E.g. `text-decoration: none;`
+|none
+|No text decoration.  E.g. `text-decoration: none;`
 
-| cn1-3d
-| 3D text.  E.g. `text-decoraton: cn1-3d;`
+|cn1-3d
+|3D text.  E.g. `text-decoraton: cn1-3d;`
 
-| cn1-3d-lowered
-| 3D lowered text.  E.g. `text-decoration: cn1-3d-lowered;`
+|cn1-3d-lowered
+|3D lowered text.  E.g. `text-decoration: cn1-3d-lowered;`
 
-| cn1-3d-shadow-north
-| 3D text with north shadow.  E.g. `text-decoration: cn1-3d-shadow-north;`
+|cn1-3d-shadow-north
+|3D text with north shadow.  E.g. `text-decoration: cn1-3d-shadow-north;`
 |===
