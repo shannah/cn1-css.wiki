@@ -35,7 +35,7 @@ This section will contain more in-depth coverage of supported CSS properties and
 [[text-decoration]]
 === text-decoration
 
-**Available Properties**
+**Available Values**
 
 [cols="2*"]
 |===
