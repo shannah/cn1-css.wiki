@@ -1,4 +1,29 @@
-You can use both system fonts and true type fonts in your CSS stylesheet.  True Type fonts need to be defined in a `@font-face` directive before they can be referenced.  True-type fonts have the advantage that you can specify their sizes in generic terms (e.g. `small`, `medium`, `large`) and in more specific units such as millimeters (`mm`).
+You can use system fonts, true type fonts, and native fonts in your CSS stylesheet.  True Type fonts need to be defined in a `@font-face` directive before they can be referenced.  True-type fonts and native fonts have the advantage that you can specify their sizes in generic terms (e.g. `small`, `medium`, `large`) and in more specific units such as millimeters (`mm`) or pixels (`px`).
+
+**Example Native Fonts**
+
+[source,css]
+----
+SideCommand {
+    font-family:  "native:MainThin";
+    font-size: 5mm;
+}
+----
+
+The following native fonts are available:  
+
+.`native:MainThin`
+.`native:MainLight`
+.`native:MainRegular`
+.`native:MainBold`
+.`native:MainBlack`
+.`native:ItalicThin`
+.`native:ItalicLight`
+.`native:ItalicRegular`
+.`native:ItalicBold`
+.`native:ItalicBlack`
+
+For more information about Codename One's native font support, see https://www.codenameone.com/blog/good-looking-by-default-native-fonts-simulator-detection-more.html[this blog post].
 
 **Example TTF Fonts**
 
