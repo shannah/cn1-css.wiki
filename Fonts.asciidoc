@@ -12,16 +12,16 @@ SideCommand {
 
 The following native fonts are available:  
 
-.`native:MainThin`
-.`native:MainLight`
-.`native:MainRegular`
-.`native:MainBold`
-.`native:MainBlack`
-.`native:ItalicThin`
-.`native:ItalicLight`
-.`native:ItalicRegular`
-.`native:ItalicBold`
-.`native:ItalicBlack`
+. `native:MainThin`
+. `native:MainLight`
+. `native:MainRegular`
+. `native:MainBold`
+. `native:MainBlack`
+. `native:ItalicThin`
+. `native:ItalicLight`
+. `native:ItalicRegular`
+. `native:ItalicBold`
+. `native:ItalicBlack`
 
 For more information about Codename One's native font support, see https://www.codenameone.com/blog/good-looking-by-default-native-fonts-simulator-detection-more.html[this blog post].
 
