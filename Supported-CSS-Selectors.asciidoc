@@ -127,6 +127,14 @@ e.g.
 }
 ----
 
+In the above example, the constants referring to an image name as a string requires that the image exists in one of the following locations:
+
+. `res/<cssfilename>/<imageName>`
+. `../res/<cssfilename>/<imageName>`
+. `../../res/<cssfilename>/<imageName>`
+
+*or* that it has been defined as a background image in some selector in this CSS file.
+
 === `Default`
 
 The `Default` selector is special in that it will set properties on the theme's "default" element.  The default element is a special UIID in Codename One from which all other UIIDs in the same theme are derived.  This is a good place to set things like default fonts or background-colors.
