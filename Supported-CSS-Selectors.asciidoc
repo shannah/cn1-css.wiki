@@ -13,7 +13,7 @@ The following are a few possible selectors you can include in your stylesheet.
 
 . `Button` - Defines styles for the "Button" UIID.
 . `Button.pressed` - Defines styles for the "Button" UIID's "pressed" state.
-. `Button, TextField, Form ` - Defines styles for the "Button", "TextField", and "Form" UIIDs.
+. `Button, TextField, Form` - Defines styles for the "Button", "TextField", and "Form" UIIDs.
 
 **Example 1:**
 
