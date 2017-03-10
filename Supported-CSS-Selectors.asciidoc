@@ -63,6 +63,70 @@ The `#Device` selector allows you to define which device resolutions this CSS fi
 
 The `#Constants` selector allows you to specify theme constants.
 
+e.g.
+
+[source,css]
+----
+#Constants {
+    PopupDialogArrowBool: false;
+    calTitleDayStyleBool: true;
+    calTransitionVertBool: false;
+    calendarLeftImage: "calendar-arrow-left.png";
+    calendarRightImage: "calendar-arrow-right.png";
+    centeredPopupBool: false;
+    checkBoxCheckDisFocusImage: "Check-Box_Normal.png";
+    checkBoxCheckedFocusImage: "Check-Box_Press.png";
+    checkBoxCheckedImage: "Check-Box_Press.png";
+    checkBoxOppositeSideBool: true;
+    checkBoxUncheckedFocusImage: "Check-Box_Normal.png";
+    checkBoxUncheckedImage: "Check-Box_Normal.png";
+    comboImage: "combo.png";
+    commandBehavior: "Side";
+    dialogTransitionIn: "fade";
+    dialogTransitionOut: "fade";
+    dlgButtonCommandUIID: "DialogButton";
+    dlgCommandGridBool: true;
+    dlgInvisibleButtons: #1a1a1a;
+    formTransitionIn: "empty";
+    formTransitionOut: "slide";
+    includeNativeBool: true;
+    menuImage: "of_menu.png";
+    noTextModeBool: true;
+    onOffIOSModeBool: true;
+    otherPopupRendererBool: false;
+    pureTouchBool: true;
+    radioSelectedFocusImage: "Radio_btn_Press.png";
+    radioSelectedImage: "Radio_btn_Press.png";
+    radioUnselectedFocusImage: "Radio_btn_Normal.png";
+    radioUnselectedImage: "Radio_btn_Normal.png";
+    sideMenuImage: "menu.png";
+    switchMaskImage: "switch-mask-3.png";
+    switchOffImage: "switch-off-3.png";
+    switchOnImage: "switch-on-3.png";
+    tabPlacementInt: 0;
+    backIconImage: "Back-icon.png";
+    articleSourceIconImage: "Source-icon.png";
+    articleDateIconImage: "Date-icon.png";
+    articleArrowRightImage: "Arrow-right.png";
+    articleShareIconImage: "Share-icon.png";
+    articleBookmarkIconImage: "Bookmark-icon.png";
+    articleTextIconImage: "Text-icon.png";
+    articleCommentsIconImage: "Comments-icon.png";
+    newsIconImage: "News-icon.png";
+    channelsIconImage: "Channels-icon.png";
+    bookmarksIconImage: "Bookmarks-icon.png";
+    overviewIconImage: "Overview-icon.png";
+    calendarIconImage: "Calendar-icon.png";
+    timelineIconImage: "Timeline-icon.png";
+    profileIconImage: "Profile-icon.png";
+    widgetsIconImage: "Widgets-icon.png";
+    settingsIconImage: "Settings-icon.png";
+    SubmitIconImage: "Submit-icon.png";
+    SubmitIconDarkImage: "SubmitButtonLight-icon.png";
+    
+}
+----
+
 === `Default`
 
 The `Default` selector is special in that it will set properties on the theme's "default" element.  The default element is a special UIID in Codename One from which all other UIIDs in the same theme are derived.  This is a good place to set things like default fonts or background-colors.
