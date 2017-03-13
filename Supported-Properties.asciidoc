@@ -64,7 +64,92 @@ This section will contain more in-depth coverage of supported CSS properties and
 [[background]]
 === background
 
-The `background` property supports most standard https://developer.mozilla.org/en-US/docs/Web/CSS/background[CSS values] for setting the background color, or background image.  It also supports some special Codename One values, which are identifiers with a "cn1-" prefix.  The following special values are available:
+The `background` property supports most standard https://developer.mozilla.org/en-US/docs/Web/CSS/background[CSS values] for setting the background color, or background image.
+
+==== Gradients
+
+Both the `linear-gradient` and `radial-gradient` CSS functions are fully supported by this library.  If Codename One is capable of rendering the gradient natively then the theme resource file generated will only include encoded parameters for the gradients.  If the gradient is not supported by Codename One, then the module will fall back to an image background which it generates at compile-time.  It is generally preferable to try to stick to gradients that Codename One supports natively.  This will result in a smaller theme resource file since it doesn't need to generate any images for the gradient.
+
+**Natively Supported `linear-gradient` Syntax**
+
+In order for a linear gradient to be natively supported by Codename One, the following properties must be met:
+
+. The gradient function has exactly two color stops.
+. The gradient is either perfectly horizontal or perfectly vertical.  (e.g Direction can be `0deg`, `90deg`, `180deg`, or `270deg`.
+
+**Examples**
+
+[source,css]
+----
+MyContainer {
+    background: linear-gradient(0deg, red, blue);
+}
+----
+
+TODO: Add screenshot
+
+[source,css]
+----
+MyContainer {
+    background: linear-gradient(to top, red, blue);
+}
+----
+
+TODO: Add screenshot
+
+
+[source,css]
+----
+MyContainer {
+    background: linear-gradient(90deg, #cccccc, white);
+}
+----
+
+TODO: Add Screenshot
+
+[source,css]
+----
+MyContainer {
+    background: linear-gradient(to left, rgba(255, 0, 0, 1.0), #cccccc);
+}
+----
+
+TODO: Add Screenshot
+
+**Unsupported `linear-gradient` syntax**
+
+The following are some examples of linear gradients that aren't supported natively by Codename One, and will result in a background image to be generated at compile-time:
+
+[source,css]
+----
+MyComponent {
+    background: linear-gradient(45deg, red, blue);
+}
+----
+
+TODO: Add Screenshot
+
+The above example is not supported natively because the gradient direction is 45 degrees.  Codename One only supports 0, 90, 180, and 270 degrees natively.  Therefore this would result in a background image being generated at compile-time with the appropriate gradient.
+
+[source,css]
+----
+MyComponent {
+    background: linear-gradient(90deg, rgba(255, 0, 0, 0.5), blue);
+}
+----
+
+TODO: Add screenshot
+
+The above linear-gradient is not supported natively because the stop colours have different transparencies.  The first color has an opacity of 0.5, and the second as an opacity of 1.0 (implicitly).  Therefore, this would result in the gradient being generated as an image at compile-time.
+
+**Natively Supported `radial-gradient` Syntax**
+
+TODO
+
+[[cn1-background-type]]
+=== cn1-background-type
+
+It also supports some special Codename One values, which are identifiers with a "cn1-" prefix.  The following special values are available:
 
 [cols="2*"]
 |===
