@@ -74,7 +74,7 @@ Both the `linear-gradient` and `radial-gradient` CSS functions are fully support
 
 In order for a linear gradient to be natively supported by Codename One, the following properties must be met:
 
-. The gradient function has exactly two color stops.
+. The gradient function has exactly two color stops, and these colors have the same opacity.
 . The gradient is either perfectly horizontal or perfectly vertical.  (e.g Direction can be `0deg`, `90deg`, `180deg`, or `270deg`.
 
 **Examples**
