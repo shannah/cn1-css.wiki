@@ -165,7 +165,7 @@ MyContainer {
 }
 ----
 
-image::images/radial-gradient-c200.png[Radial gradient 0 to 100]
+image::images/radial-gradient-c100.png[Radial gradient 0 to 100]
 
 [source,css]
 ----
