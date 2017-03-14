@@ -158,9 +158,41 @@ More complex gradients are supported by this library, but they will be generated
 
 **Examples**
 
-image::images/radial-gradient-c100.png[Radial gradient 0 to 100]
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle, gray, white);
+}
+----
 
+image::images/radial-gradient-c200.png[Radial gradient 0 to 100]
 
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle, gray, white 200%);
+}
+----
+
+image::images/radial-gradient-c200.png[Radial gradient 0 to 200]
+
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle at left, gray, white);
+}
+----
+
+image::images/radial-gradient-xeq0.png[Radial gradient at left]
+
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle at right, gray, white);
+}
+----
+
+image::images/radial-gradient-xeq1.png[Radial gradient at right]
 
 
 [[cn1-background-type]]
