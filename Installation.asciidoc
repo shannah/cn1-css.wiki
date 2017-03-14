@@ -1,4 +1,19 @@
-== Netbeans Instructions
+== Using Command-Line Installer
+
+The easiest way to install the CSS library in your Codename One project is to use the command-line installer, which works on Windows, Mac, and Linux and should be compatible with Netbeans, Eclipse, and IntelliJ projects.
+
+[source, bash]
+----
+$ cd /path/to/cn1-project
+$ npm install -g codenameone-cli
+$ cn1 css install
+----
+
+(If you already have https://www.npmjs.com/package/codenameone-cli[codenameone-cli] installed, you can skip the `npm install ...` command).
+
+== Manual Installation
+
+=== Netbeans Instructions
 
 . Download latest https://github.com/shannah/cn1-css/releases[cn1css-ant-task.jar] and copy into your project's `lib` directory.
 . Copy the following snippet into you project's `build.xml` file:
@@ -29,7 +44,7 @@ to
 
 Now that you have the build script set up to process CSS files, you can add a CSS file to your project and use it in your project.  Check out https://github.com/shannah/cn1-css#usage--how-it-works[usage instructions] for more.
  
-== Eclipse Instructions
+=== Eclipse Instructions
 
 . Download latest https://github.com/shannah/cn1-css/releases[cn1css-ant-task.jar] and copy into your project's `lib` directory.
 . Copy the following snippet into you project's `build.xml` file:
