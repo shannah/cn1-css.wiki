@@ -1,6 +1,6 @@
 == Using Command-Line Installer
 
-The easiest way to install the CSS library in your Codename One project is to use the command-line installer, which works on Windows, Mac, and Linux and should be compatible with Netbeans, Eclipse, and IntelliJ projects.
+The easiest way to install the CSS library in your Codename One project is to use the command-line installer, which works on Windows, Mac, and Linux and should be compatible with Netbeans, Eclipse, and IntelliJ projects. It requires https://nodejs.org/en/[NodeJS] to be installed first.
 
 [source, bash]
 ----
