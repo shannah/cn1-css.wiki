@@ -74,10 +74,30 @@ Things that will trigger image border generation for a UIID:
 
 . Non-pixel units `border-width`.  (Except with the `cn1-round-border` and `cn1-pill-border` styles).
 . Using the `border-radius` directive.
-. Using `box-shadow`
+. Using `box-shadow` (Except when using `cn1-round-border` or `cn1-pill-border` styles).
 . Using a background gradient in combination with a border or any kind.
 . Using a different `border-width`, `border-style`, or `border-color` for different sides of the border.
 . Using a `filter`
+
+=== Round Borders
+
+Rounded borders can be achieved in a few different ways.  The easiest methods are:
+
+. **The `cn1-round-border` style**.  This will render a circular round border in the background **natively**.  I.e. this doesn't require generation of an image border.
+. **The `cn1-pill-border` style**.  This will render a pill-shaped border in the background natively.  This also doesn't require generation of an image border.
+. **The `border-radius` property.  This will round the corners of the border.  This currently results in an image-border being generated.
+
+**Examples using `cn1-round-border`**
+
+TODO
+
+**Examples using `cn1-pill-border`**
+
+TODO
+
+**Examples using `border-radius`**
+
+TODO
 
 [[background]]
 == background
