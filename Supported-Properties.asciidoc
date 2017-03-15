@@ -63,6 +63,22 @@ a|3D lowered text.  E.g. `text-decoration: cn1-3d-lowered;` image:images/cn1-3d-
 
 For other CSS font settings see link:Fonts[Fonts]
 
+[[border]]
+== border
+
+This library supports the https://developer.mozilla.org/en-US/docs/Web/CSS/border[border property] and most of its variants (e.g. https://developer.mozilla.org/en-US/docs/Web/CSS/border-width[border-width], https://developer.mozilla.org/en-US/docs/Web/CSS/border-style[border-style], and https://developer.mozilla.org/en-US/docs/Web/CSS/border-color[border-color].  It will try to use native CN1 styles for generating borders if possible.  If the border definition is too complex, it will fall-back to generating a 9-piece image border at compile-time.  This has the effect of making the resulting resource file larger, but will produce good runtime performance, and an look that is faithful to the provided CSS.
+
+The algorithm used to determine whether to use a native border or to generate a 9-piece image, is complex, but the following guidelines may help you if you wish to design borders that can be rendered natively in CN1:
+
+Things that will trigger image border generation for a UIID:
+
+. Non-pixel units `border-width`.  (Except with the `cn1-round-border` and `cn1-pill-border` styles).
+. Using the `border-radius` directive.
+. Using `box-shadow`
+. Using a background gradient in combination with a border or any kind.
+. Using a different `border-width`, `border-style`, or `border-color` for different sides of the border.
+. Using a `filter`
+
 [[background]]
 == background
 
