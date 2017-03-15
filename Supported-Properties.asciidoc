@@ -53,12 +53,18 @@ This section will contain more in-depth coverage of supported CSS properties and
 
 |cn1-3d
 |3D text.  E.g. `text-decoraton: cn1-3d;`
++
+image::images/cn1-3d.png[cn1-3d screenshot]
 
 |cn1-3d-lowered
 |3D lowered text.  E.g. `text-decoration: cn1-3d-lowered;`
++
+image::images/cn1-3d-lowered.png[cn1-3d-lowered screenshot]
 
 |cn1-3d-shadow-north
 |3D text with north shadow.  E.g. `text-decoration: cn1-3d-shadow-north;`
++
+image::images/cn1-3d-shadow-north.png[cn1-3d-shadow-north screenshot]
 |===
 
 [[background]]
