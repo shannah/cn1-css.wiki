@@ -1,4 +1,4 @@
-== Standard CSS Properties
+= Standard CSS Properties
 
 . `padding`  (and variants)
 . `margin` (and variants)
@@ -21,19 +21,19 @@
 . `width`  (only used for generating background-images and borders)
 . `height` (only used for generating background-images and borders)
 
-== Custom Properties
+= Custom Properties
 
 . `cn1-source-dpi` - Used to specify source DPI for multi-image generation of background images.
 . `cn1-background-type` - Used to explicitly specify the background-type that should be used for the class.
 . `cn1-9patch` - Used to explicitly specify the slices used when generating 9-piece borders.
 . `cn1-derive` - Used to specify that this UIID should derive from an existing UIID.
 
-== CSS Property Reference
+= CSS Property Reference
 
 This section will contain more in-depth coverage of supported CSS properties and available values.   It is not currently comprehensive as I need time to populate it.
 
 [[text-decoration]]
-=== text-decoration
+== text-decoration
 
 **Available Values**
 
@@ -64,7 +64,7 @@ a|3D lowered text.  E.g. `text-decoration: cn1-3d-lowered;` image:images/cn1-3d-
 For other CSS font settings see link:Fonts[Fonts]
 
 [[background]]
-=== background
+== background
 
 The `background` property supports most standard https://developer.mozilla.org/en-US/docs/Web/CSS/background[CSS values] for setting the background color, or background image.
 
