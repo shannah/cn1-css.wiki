@@ -4,15 +4,15 @@
 . `margin` (and variants)
 . `border` (and variants)
 . `border-radius`
-. `background`
+. `background` (Usage <<background, below>>)
 . `background-color`
 . `background-repeat`
 . `background-image`
-. `font`
-. `font-family`
-. `font-style`
-. `font-size`
-. `@font-face`
+. `font`(Usage on link:Fonts[Fonts wiki page])
+. `font-family` (Usage on link:Fonts[Fonts wiki page])
+. `font-style` (Usage on link:Fonts[Fonts wiki page])
+. `font-size` (Usage on link:Fonts[Fonts wiki page])
+. `@font-face` (Usage on link:Fonts[Fonts wiki page])
 . `color`
 . `text-align`
 . `text-decoration`(Usage <<text-decoration, below>>)
