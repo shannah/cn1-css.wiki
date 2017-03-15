@@ -82,39 +82,38 @@ In order for a linear gradient to be natively supported by Codename One, the fol
 [source,css]
 ----
 MyContainer {
-    background: linear-gradient(0deg, red, blue);
+   background: linear-gradient(0deg, #ccc, #666);
 }
 ----
 
-TODO: Add screenshot
+image::images/linear-gradient-0deg.png[Native linear gradient 0 degrees]
 
 [source,css]
 ----
 MyContainer {
-    background: linear-gradient(to top, red, blue);
+    background: linear-gradient(to top, #ccc, #666);
 }
 ----
 
-TODO: Add screenshot
-
+image::images/linear-gradient-to-top.png[Native linear gradient to top]
 
 [source,css]
 ----
 MyContainer {
-    background: linear-gradient(90deg, #cccccc, white);
+    background: linear-gradient(90deg, #ccc, #666);
 }
 ----
 
-TODO: Add Screenshot
+image::images/linear-gradient-90deg.png[Native linear gradient 90deg]
 
 [source,css]
 ----
 MyContainer {
-    background: linear-gradient(to left, rgba(255, 0, 0, 1.0), #cccccc);
+    background: linear-gradient(to left, #ccc, #666);
 }
 ----
 
-TODO: Add Screenshot
+image::images/linear-gradient-to-left.png[Native linear gradient to left]
 
 **Unsupported `linear-gradient` syntax**
 
@@ -123,22 +122,22 @@ The following are some examples of linear gradients that aren't supported native
 [source,css]
 ----
 MyComponent {
-    background: linear-gradient(45deg, red, blue);
+    background: linear-gradient(45deg, #eaeaea, #666666);
 }
 ----
 
-TODO: Add Screenshot
+image::images/linear-gradient-45deg.png[45deg gradient rendered at compile-time - uses background image]
 
 The above example is not supported natively because the gradient direction is 45 degrees.  Codename One only supports 0, 90, 180, and 270 degrees natively.  Therefore this would result in a background image being generated at compile-time with the appropriate gradient.
 
 [source,css]
 ----
 MyComponent {
-    background: linear-gradient(90deg, rgba(255, 0, 0, 0.5), blue);
+    background: linear-gradient(90deg, rgba(255, 0, 0, 0.6), blue);
 }
 ----
 
-TODO: Add screenshot
+image::images/linear-gradient-diff-alpha.png[Linear gradient with different alpha]
 
 The above linear-gradient is not supported natively because the stop colours have different transparencies.  The first color has an opacity of 0.5, and the second as an opacity of 1.0 (implicitly).  Therefore, this would result in the gradient being generated as an image at compile-time.
 
