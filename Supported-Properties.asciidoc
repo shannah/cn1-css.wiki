@@ -61,10 +61,18 @@ a|3D lowered text.  E.g. `text-decoration: cn1-3d-lowered;` image:images/cn1-3d-
 |3D text with north shadow.  E.g. `text-decoration: cn1-3d-shadow-north;` image:images/cn1-3d-shadow-north.png[cn1-3d-shadow-north screenshot]
 |===
 
+For other CSS font settings see link:Fonts[Fonts]
+
 [[background]]
 === background
 
 The `background` property supports most standard https://developer.mozilla.org/en-US/docs/Web/CSS/background[CSS values] for setting the background color, or background image.
+
+WARNING: 9-piece Image borders always take precedence over background settings in Codename One.  If your background directive seems to have no effect, it is likely because the theme has specified a 9-piece image border for the UIID.  You can disable the image border using a directive like `border: none`.
+
+==== Background Images
+
+See link:Images[Images]
 
 ==== Gradients
 
