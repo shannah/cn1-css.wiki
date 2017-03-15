@@ -144,7 +144,56 @@ The above linear-gradient is not supported natively because the stop colours hav
 
 **Natively Supported `radial-gradient` Syntax**
 
-TODO
+The following syntax is supported natively for radial gradients.  Other syntaxes are also supported by the CSS library, but they will use compile-time image generation for the gradients rather than generating them at runtime.
+
+[source,css]
+----
+background: radial-gradient(circle [closest-side] [at <position>], <color stop>, <color stop>)
+----
+
+. `<position>` - The position using either offset keywords or percentages. 
+. `<color stop>` - Either a color alone, or a color followed by a percentage.  0% indicates that color begins at center of the circle.  100% indicates that the color begins at the closest edge of the bounding box.  Higher/lower values (>0%) will shift the color further or closer to circle's center.   If the first color stop is set to a non-zero value, the gradient cannot be rendered natively by Codename One, and an image of the gradient will instead be generated at compile-time.
+
+More complex gradients are supported by this library, but they will be generated at compile-time.  For more information about the `radial-gradient` CSS function see https://developer.mozilla.org/en-US/docs/Web/CSS/radial-gradient[its MDN Wiki page].
+
+**Examples**
+
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle, gray, white);
+}
+----
+
+image::images/radial-gradient-c100.png[Radial gradient 0 to 100]
+
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle, gray, white 200%);
+}
+----
+
+image::images/radial-gradient-c200.png[Radial gradient 0 to 200]
+
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle at left, gray, white);
+}
+----
+
+image::images/radial-gradient-xeq0.png[Radial gradient at left]
+
+[source,css]
+----
+MyContainer {
+    background: radial-gradient(circle at right, gray, white);
+}
+----
+
+image::images/radial-gradient-xeq1.png[Radial gradient at right]
+
 
 [[cn1-background-type]]
 === cn1-background-type
