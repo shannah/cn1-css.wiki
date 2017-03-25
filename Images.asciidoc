@@ -18,8 +18,6 @@ SomeStyle {
 
 == Multi-Images as Inputs
 
-WARNING: Using Multi-images as inputs as described in this section is not part of the 1.0 release.  It will be included in 1.1.
-
 If you have already generated images in all of the appropriate sizes for all densities, you can provide them in the same file structure used by the Codename One XML resource files:  The image path is a directory that contains images named after the density that they are intended to be used for.  The possible names include:
 
 . verylow.png
