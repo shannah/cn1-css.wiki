@@ -52,7 +52,7 @@ css/
               ... etc...
 ----
 
-NOTE: Multi-image inputs are only supported for local URLs.  You cannot use remove (e.g. `http://`) urls with multi-image inputs.
+NOTE: Multi-image inputs are only supported for local URLs.  You cannot use remote (e.g. `http://`) urls with multi-image inputs.
 
 == Image Constants
 
