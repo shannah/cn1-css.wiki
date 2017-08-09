@@ -16,6 +16,8 @@ SomeStyle {
 }
 ----
 
+NOTE: `cn1-source-dpi` values are meant to fall into threshold ranges. Values less than or equal to 120, are interpreted as low density.  121 - 160 are medium density (iPhone 3GS).  161 - 320, very high density (iPhone 4S).  321 - 480 == HD.  481 and higher == 2HD.  In general, you should try to use images that are one of these DPIs exactly:  160, 320, or 480, then images will be scaled up or down to the other densities accordingly.
+
 === Multi-Images vs Regular Images
 
 By default all images are imported as multi-images.  If you want to import an image as a "regular" image, you can simply set `cn1-source-dpi` to `0`.  E.g.
