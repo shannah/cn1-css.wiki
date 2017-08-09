@@ -23,7 +23,7 @@
 
 = Custom Properties
 
-. `cn1-source-dpi` - Used to specify source DPI for multi-image generation of background images.  Accepted values:  `120` (Low res), `160` (Medium Res), `320` (Very High Res), `480` (HD), Higher than `480` (2HD)
+. `cn1-source-dpi` - Used to specify source DPI for multi-image generation of background images.  Accepted values: `0` (Not multi-image),  `120` (Low res), `160` (Medium Res), `320` (Very High Res), `480` (HD), Higher than `480` (2HD)
 . `cn1-background-type` - Used to explicitly specify the background-type that should be used for the class.
 . `cn1-9patch` - Used to explicitly specify the slices used when generating 9-piece borders.
 . `cn1-derive` - Used to specify that this UIID should derive from an existing UIID.
