@@ -251,7 +251,7 @@ It also supports some special Codename One values, which are identifiers with a 
 |cn1-image-scaled-fill
 |TODO
 
-|cn1-image-scalled-fit
+|cn1-image-scaled-fit
 |TODO
 
 |cn1-image-tile-both
