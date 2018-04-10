@@ -91,7 +91,23 @@ Rounded borders can be achieved in a few different ways.  The easiest methods ar
 
 TODO
 
-**Examples using `cn1-pill-border`**
+[source,css]
+----
+RoundBorder {
+    border: 1px #3399ff  cn1-round-border;
+    text-align:center;
+    margin:2mm;
+    padding:3mm;
+}
+
+RoundBorderFilled {
+    background: cn1-round-border;
+    background-color: #ccc;
+    text-align:center;
+    margin:2mm;
+    padding:3mm;
+}
+----
 
 [source,css]
 ----
@@ -112,21 +128,13 @@ PillBorderFilled {
 
 [source,css]
 ----
-RoundBorder {
-    border: 1px #3399ff  cn1-round-border;
-    text-align:center;
-    margin:2mm;
-    padding:3mm;
-}
-
-RoundBorderFilled {
-    background: cn1-round-border;
-    background-color: #ccc;
-    text-align:center;
-    margin:2mm;
-    padding:3mm;
+RoundRectLabel {
+    background-color: red;
+    border-radius: 2mm;
+    
 }
 ----
+
 
 [[background]]
 == background
