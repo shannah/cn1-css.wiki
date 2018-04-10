@@ -93,7 +93,8 @@ TODO
 
 **Examples using `cn1-pill-border`**
 
-~~~~
+[source,css]
+----
 PillBorder {
     border: 1pt #3399ff cn1-pill-border;
     text-align:center;
@@ -105,11 +106,12 @@ PillBorderFilled {
     color:white;
     text-align:center;
 }
-~~~~
+----
 
 **Examples using `border-radius`**
 
-~~~~
+[source,css]
+----
 RoundBorder {
     border: 1px #3399ff  cn1-round-border;
     text-align:center;
@@ -124,7 +126,7 @@ RoundBorderFilled {
     margin:2mm;
     padding:3mm;
 }
-~~~~
+----
 
 [[background]]
 == background
