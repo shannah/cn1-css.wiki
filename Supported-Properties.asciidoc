@@ -85,11 +85,9 @@ Rounded borders can be achieved in a few different ways.  The easiest methods ar
 
 . **The `cn1-round-border` style**.  This will render a circular round border in the background **natively**.  I.e. this doesn't require generation of an image border.
 . **The `cn1-pill-border` style**.  This will render a pill-shaped border in the background natively.  This also doesn't require generation of an image border.
-. **The `border-radius` property.  This will round the corners of the border.  If the style can be achieved using the `RoundRectBorder` in CodenameOne, then it will use that border.  If not, this will cause the style to be generated as an image border.
+. **The `border-radius` property**.  This will round the corners of the border.  If the style can be achieved using the `RoundRectBorder` in CodenameOne, then it will use that border.  If not, this will cause the style to be generated as an image border.
 
 **Examples using `cn1-round-border`**
-
-TODO
 
 [source,css]
 ----
@@ -108,6 +106,8 @@ RoundBorderFilled {
     padding:3mm;
 }
 ----
+
+**Examples using `cn1-pill-border`**
 
 [source,css]
 ----
@@ -134,6 +134,16 @@ RoundRectLabel {
     
 }
 ----
+`cn1-pill-border` and `cn1-round-border` don't support the standard CSS `box-shadow` property.  This is because the `box-shadow` property parameters don't map nicely onto the shadow parameters for the Codename One `RoundBorder` class.  To get shadows on the `cn1-pill-border`, you should use one or more of the following CSS properties:
+
+. `cn1-box-shadow-spread` - Accepts values in any scalar unit (e.g. px, mm, cm, etc...).  This maps directly to the border's https://www.codenameone.com/javadoc/com/codename1/ui/plaf/RoundBorder.html#shadowSpread-int-boolean-[shadowSpread] property.
+. `cn1-box-shadow-h` - Accepts values in real values or integers (not a scalar unit).  This maps directly to the border's https://www.codenameone.com/javadoc/com/codename1/ui/plaf/RoundBorder.html#shadowX-float-[shadowX] property.
+. `cn1-box-shadow-v` - Accepts values in real values or integers (not a scalar unit).  This maps directly to the border's https://www.codenameone.com/javadoc/com/codename1/ui/plaf/RoundBorder.html#shadowY-float-[shadowY] property.
+. `cn1-box-shadow-blur` - Scalar value.  Maps to the border's https://www.codenameone.com/javadoc/com/codename1/ui/plaf/RoundBorder.html#shadowBlur-float-[shadowBlur] property.
+. `cn1-box-shadow-color` - The shadow color
+
+Currently using the regular CSS `box-shadow` in conjunction with `border-radius` will cause a 9-piece border to be generated rather than mapping to the `RoundRectBorder`.  If, however, you use the `cn1-box-*` properties for the shadow instead, it will use the RoundRectBorder - assuming that no other styles are specified that trigger an image border to be generated.
+
 
 
 [[background]]
