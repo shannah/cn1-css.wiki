@@ -85,7 +85,7 @@ Rounded borders can be achieved in a few different ways.  The easiest methods ar
 
 . **The `cn1-round-border` style**.  This will render a circular round border in the background **natively**.  I.e. this doesn't require generation of an image border.
 . **The `cn1-pill-border` style**.  This will render a pill-shaped border in the background natively.  This also doesn't require generation of an image border.
-. **The `border-radius` property.  This will round the corners of the border.  This currently results in an image-border being generated.
+. **The `border-radius` property.  This will round the corners of the border.  If the style can be achieved using the `RoundRectBorder` in CodenameOne, then it will use that border.  If not, this will cause the style to be generated as an image border.
 
 **Examples using `cn1-round-border`**
 
@@ -93,11 +93,38 @@ TODO
 
 **Examples using `cn1-pill-border`**
 
-TODO
+~~~~
+PillBorder {
+    border: 1pt #3399ff cn1-pill-border;
+    text-align:center;
+}
+
+PillBorderFilled {
+    background: cn1-pill-border;
+    background-color: #3399ff;
+    color:white;
+    text-align:center;
+}
+~~~~
 
 **Examples using `border-radius`**
 
-TODO
+~~~~
+RoundBorder {
+    border: 1px #3399ff  cn1-round-border;
+    text-align:center;
+    margin:2mm;
+    padding:3mm;
+}
+
+RoundBorderFilled {
+    background: cn1-round-border;
+    background-color: #ccc;
+    text-align:center;
+    margin:2mm;
+    padding:3mm;
+}
+~~~~
 
 [[background]]
 == background
